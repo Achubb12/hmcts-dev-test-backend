@@ -159,6 +159,10 @@ dependencies {
 
   implementation 'com.github.hmcts.java-logging:logging:6.1.9'
 
+  implementation 'org.springframework.boot:spring-boot-starter-jdbc:4.1.0'
+
+  implementation 'org.postgresql:postgresql'
+
   implementation "org.apache.logging.log4j:log4j-api:${log4JVersion}"
   implementation "org.apache.logging.log4j:log4j-to-slf4j:${log4JVersion}"
   implementation "ch.qos.logback:logback-classic:${logbackVersion}"
